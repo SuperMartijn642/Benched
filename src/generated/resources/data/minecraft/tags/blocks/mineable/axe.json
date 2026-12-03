@@ -1,11 +1,29 @@
 {
   "replace": false,
   "values": [
-    "benched:birch_bench",
-    "benched:dark_oak_bench",
-    "benched:jungle_bench",
-    "benched:spruce_bench",
-    "benched:acacia_bench",
-    "benched:bench"
+    {
+      "id": "benched:acacia_bench",
+      "required": true
+    },
+    {
+      "id": "benched:spruce_bench",
+      "required": true
+    },
+    {
+      "id": "benched:birch_bench",
+      "required": true
+    },
+    {
+      "id": "benched:dark_oak_bench",
+      "required": true
+    },
+    {
+      "id": "benched:bench",
+      "required": true
+    },
+    {
+      "id": "benched:jungle_bench",
+      "required": true
+    }
   ]
 }

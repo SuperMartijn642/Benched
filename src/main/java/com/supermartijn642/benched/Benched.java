@@ -56,6 +56,7 @@ public class Benched {
             "seat_entity",
             () -> EntityType.Builder.of((type, level) -> new SeatEntity(level), MobCategory.MISC)
                 .sized(0, 0)
+                .noLootTable()
                 .build(ResourceKey.create(Registries.ENTITY_TYPE, Identifier.fromNamespaceAndPath("benched", "seat_entity")))
         );
     }
